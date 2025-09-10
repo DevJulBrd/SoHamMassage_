@@ -1,0 +1,11 @@
+:root {
+  --backgroundWhite: #f5cce8;
+  --backgroundPink: #ec9ded;
+  --neutral: #c880b7;
+  --textLight: #9f6ba0;
+  --textDarck: #4a2040;
+
+  --fontText: "Story Script", ui-serif, serif;
+  --fontImpact: "Archivo Black", system-ui, sans-serif;
+  --fontTitle: "Fjalla One", system-ui, sans-serif;
+}
